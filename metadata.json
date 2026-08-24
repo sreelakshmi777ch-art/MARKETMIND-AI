@@ -1,0 +1,6 @@
+{
+  "name": "MarketMind-AI",
+  "description": "Customer Segmentation & Personalized Marketing Intelligence Platform for Indian businesses, featuring 360° Customer Profiles, CLV Modeling, Churn Signals, Campaign Recommendation Engine, and What-If Marketing Simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
